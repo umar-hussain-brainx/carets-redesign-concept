@@ -166,8 +166,9 @@ th:first-child,td:first-child{text-align:left;padding-left:0}
 thead th{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);border-bottom:1.5px solid var(--ink);vertical-align:bottom}
 thead th.us{color:var(--white);background:var(--ink)}
 td.us{background:var(--paper);font-weight:600}
-.yes{color:var(--oxblood);font-size:36px;font-weight:700;line-height:.6;display:inline-block;transform:translateY(8px)}
-.no{color:#B3ADA4;font-size:18px}
+.mk{width:24px;height:24px;display:inline-block;vertical-align:middle;fill:none;stroke-width:2.6}
+.mk.yes{stroke:var(--oxblood)}
+.mk.no{stroke:#A39C93;stroke-width:1.8;width:20px;height:20px}
 
 /* safety */
 .safety{position:relative;background:#1C1B19;color:var(--white);overflow:hidden;isolation:isolate}
@@ -439,12 +440,12 @@ footer .fbrand p{margin-top:16px;max-width:30ch}
       <table>
         <thead><tr><th scope="col"></th><th scope="col" class="us">Carets</th><th scope="col">Typical barefoot shoe</th><th scope="col">Typical dress shoe</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Zero drop</th><td class="us"><span class="yes" aria-label="Yes">^</span></td><td><span class="yes" aria-label="Yes">^</span></td><td><span class="no" aria-label="No">&ndash;</span></td></tr>
-          <tr><th scope="row">Wide toe box</th><td class="us"><span class="yes" aria-label="Yes">^</span></td><td><span class="yes" aria-label="Yes">^</span></td><td><span class="no" aria-label="No">&ndash;</span></td></tr>
-          <tr><th scope="row">Flexible sole</th><td class="us"><span class="yes" aria-label="Yes">^</span></td><td><span class="yes" aria-label="Yes">^</span></td><td><span class="no" aria-label="No">&ndash;</span></td></tr>
-          <tr><th scope="row">Looks like a classic dress shoe</th><td class="us"><span class="yes" aria-label="Yes">^</span></td><td><span class="no" aria-label="No">&ndash;</span></td><td><span class="yes" aria-label="Yes">^</span></td></tr>
-          <tr><th scope="row">Realistic heel profile</th><td class="us"><span class="yes" aria-label="Yes">^</span></td><td><span class="no" aria-label="No">&ndash;</span></td><td><span class="yes" aria-label="Yes">^</span></td></tr>
-          <tr><th scope="row">ASTM safety toe option</th><td class="us"><span class="yes" aria-label="Yes">^</span></td><td><span class="no" aria-label="No">&ndash;</span></td><td><span class="no" aria-label="No">&ndash;</span></td></tr>
+          <tr><th scope="row">Zero drop</th><td class="us"><svg class="mk yes" viewBox="0 0 24 24" role="img" aria-label="Yes"><path d="M4.5 12.5l5 5L19.5 7"/></svg></td><td><svg class="mk yes" viewBox="0 0 24 24" role="img" aria-label="Yes"><path d="M4.5 12.5l5 5L19.5 7"/></svg></td><td><svg class="mk no" viewBox="0 0 24 24" role="img" aria-label="No"><path d="M7 7l10 10M17 7L7 17"/></svg></td></tr>
+          <tr><th scope="row">Wide toe box</th><td class="us"><svg class="mk yes" viewBox="0 0 24 24" role="img" aria-label="Yes"><path d="M4.5 12.5l5 5L19.5 7"/></svg></td><td><svg class="mk yes" viewBox="0 0 24 24" role="img" aria-label="Yes"><path d="M4.5 12.5l5 5L19.5 7"/></svg></td><td><svg class="mk no" viewBox="0 0 24 24" role="img" aria-label="No"><path d="M7 7l10 10M17 7L7 17"/></svg></td></tr>
+          <tr><th scope="row">Flexible sole</th><td class="us"><svg class="mk yes" viewBox="0 0 24 24" role="img" aria-label="Yes"><path d="M4.5 12.5l5 5L19.5 7"/></svg></td><td><svg class="mk yes" viewBox="0 0 24 24" role="img" aria-label="Yes"><path d="M4.5 12.5l5 5L19.5 7"/></svg></td><td><svg class="mk no" viewBox="0 0 24 24" role="img" aria-label="No"><path d="M7 7l10 10M17 7L7 17"/></svg></td></tr>
+          <tr><th scope="row">Looks like a classic dress shoe</th><td class="us"><svg class="mk yes" viewBox="0 0 24 24" role="img" aria-label="Yes"><path d="M4.5 12.5l5 5L19.5 7"/></svg></td><td><svg class="mk no" viewBox="0 0 24 24" role="img" aria-label="No"><path d="M7 7l10 10M17 7L7 17"/></svg></td><td><svg class="mk yes" viewBox="0 0 24 24" role="img" aria-label="Yes"><path d="M4.5 12.5l5 5L19.5 7"/></svg></td></tr>
+          <tr><th scope="row">Realistic heel profile</th><td class="us"><svg class="mk yes" viewBox="0 0 24 24" role="img" aria-label="Yes"><path d="M4.5 12.5l5 5L19.5 7"/></svg></td><td><svg class="mk no" viewBox="0 0 24 24" role="img" aria-label="No"><path d="M7 7l10 10M17 7L7 17"/></svg></td><td><svg class="mk yes" viewBox="0 0 24 24" role="img" aria-label="Yes"><path d="M4.5 12.5l5 5L19.5 7"/></svg></td></tr>
+          <tr><th scope="row">ASTM safety toe option</th><td class="us"><svg class="mk yes" viewBox="0 0 24 24" role="img" aria-label="Yes"><path d="M4.5 12.5l5 5L19.5 7"/></svg></td><td><svg class="mk no" viewBox="0 0 24 24" role="img" aria-label="No"><path d="M7 7l10 10M17 7L7 17"/></svg></td><td><svg class="mk no" viewBox="0 0 24 24" role="img" aria-label="No"><path d="M7 7l10 10M17 7L7 17"/></svg></td></tr>
         </tbody>
       </table>
     </div>
